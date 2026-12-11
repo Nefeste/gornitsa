@@ -33,7 +33,7 @@ Read in this order (about 30 minutes):
 5. `docs/03-team.md` — roles, mailboxes, what an agent may do alone and what only the owner decides.
 6. The rest when the task touches it: `docs/06-content.md` before adding any text, picture or
    sound from outside; `docs/07-privacy.md` before touching anything that leaves the phone;
-   `docs/08-publishing.md` before a release or store listing; `docs/09-voice.md` before
+   `docs/08-publishing.md` before a release, store listing or monetisation change; `docs/09-voice.md` before
    writing text for players; `docs/10-channels.md` before drafting a post, a reply to a
    review or a letter; `docs/11-new-games.md` before planning a new game or writing the spec
    of a prototype, a vertical slice or a feature the player walks end to end;
@@ -75,6 +75,12 @@ The same applies to `@shopify/react-native-skia`, Reanimated, Expo Router, RuSto
 RuStore Review and any ads SDK: read their current docs before use. If `docs.expo.dev` is
 unreachable from your environment, the working configuration of `Nefeste/votchina` on the
 same SDK is the reference.
+
+## Monetisation records
+
+Keep the RuStore Pay and Yandex Advertising Network tables in the game's `store/forms.md`.
+Create or update them in the same PR as a purchase or advertising change. For the fields and
+operator instructions, follow [the publishing guide](docs/08-publishing.md#данные-для-кабинетов-монетизации).
 
 ## Things an agent never does alone
 
