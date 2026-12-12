@@ -40,6 +40,8 @@ Read in this order (about 30 minutes):
    `brand/README.md` before any visual work; `adr/` before proposing the opposite of a
    studio decision.
 
+Before splitting a game task between contributors, read [production roles](docs/15-production.md).
+Agree on file ownership, shared contracts, the integrator and one playable acceptance scenario.
 For game development, read [stages and acceptance](docs/12-development.md) and
 [spec scope](docs/13-game-spec.md). For a [critic review](docs/14-critic.md), keep the
 assessment separate from development. Give the critic only the rubric, actual build
