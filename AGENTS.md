@@ -40,6 +40,11 @@ Read in this order (about 30 minutes):
    `brand/README.md` before any visual work; `adr/` before proposing the opposite of a
    studio decision.
 
+For game development, read [stages and acceptance](docs/12-development.md) and
+[spec scope](docs/13-game-spec.md). For a [critic review](docs/14-critic.md), keep the
+assessment separate from development. Give the critic only the rubric, actual build
+captures and optional access to play. Record scores before comparing with prior reports.
+
 Before a prototype or a visual development cycle, read [ADR 0026](adr/0026-gameplay-target.md)
 and the game's current owner-approved target. Before changing mobile dependencies, check
 [ADR 0025](adr/0025-mobile-stack.md).
