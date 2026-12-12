@@ -47,6 +47,13 @@ For game development, read [stages and acceptance](docs/12-development.md) and
 assessment separate from development. Give the critic only the rubric, actual build
 captures and optional access to play. Record scores before comparing with prior reports.
 
+Optional repository skills for the organiser (open the linked SKILL.md from this charter
+when working in another checkout):
+- [gornitsa-playtest](.agents/skills/gornitsa-playtest/SKILL.md) for reproducible choices,
+  real build evidence and a blind comparison after scoring.
+- [gornitsa-blender-review](.agents/skills/gornitsa-blender-review/SKILL.md) for checking
+  a script-generated GLB before integration. Keep previews out of critic evidence.
+
 Before a prototype or a visual development cycle, read [ADR 0026](adr/0026-gameplay-target.md)
 and the game's current owner-approved target. Before changing mobile dependencies, check
 [ADR 0025](adr/0025-mobile-stack.md).
