@@ -40,6 +40,10 @@ Read in this order (about 30 minutes):
    `brand/README.md` before any visual work; `adr/` before proposing the opposite of a
    studio decision.
 
+Before a prototype or a visual development cycle, read [ADR 0026](adr/0026-gameplay-target.md)
+and the game's current owner-approved target. Before changing mobile dependencies, check
+[ADR 0025](adr/0025-mobile-stack.md).
+
 ## Precedence
 
 1. The owner's recorded decision. 2. This charter. 3. The project's documents.
